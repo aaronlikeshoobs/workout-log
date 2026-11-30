@@ -3051,5 +3051,159 @@
     ],
     "updatedAt": "2026-11-13",
     "effort": "solid"
+  },
+  "16:w2": {
+    "sets": [
+      {
+        "weight": "54",
+        "reps": 8
+      },
+      {
+        "weight": "54",
+        "reps": 8
+      },
+      {
+        "weight": "54",
+        "reps": 8
+      },
+      {
+        "weight": "54",
+        "reps": 8
+      },
+      {
+        "weight": "54",
+        "reps": 8
+      }
+    ],
+    "updatedAt": "2026-11-30",
+    "note": "All prescribed reps. 3-sec lowering. Weight assumed same 54 lb KB as RDL."
+  },
+  "16:f5": {
+    "sets": [
+      {
+        "weight": "54",
+        "reps": 10
+      },
+      {
+        "weight": "54",
+        "reps": 10
+      },
+      {
+        "weight": "54",
+        "reps": 10
+      },
+      {
+        "weight": "54",
+        "reps": 10
+      }
+    ],
+    "updatedAt": "2026-11-30",
+    "note": "54 lb kettlebell. All prescribed reps."
+  },
+  "16:w6": {
+    "sets": [
+      {
+        "weight": "61.7",
+        "reps": 10
+      },
+      {
+        "weight": "61.7",
+        "reps": 10
+      },
+      {
+        "weight": "61.7",
+        "reps": 10
+      }
+    ],
+    "updatedAt": "2026-11-30",
+    "note": "16 kg in one hand, 12 kg in the other (35.2 + 26.5 lb). 10 per leg each set."
+  },
+  "16:t2": {
+    "sets": [
+      {
+        "weight": 0,
+        "reps": 15
+      },
+      {
+        "weight": 0,
+        "reps": 15
+      },
+      {
+        "weight": 0,
+        "reps": 15
+      }
+    ],
+    "updatedAt": "2026-11-30",
+    "note": "Mid band. 15 per side each set."
+  },
+  "16:t3": {
+    "sets": [
+      {
+        "weight": 0,
+        "reps": 12
+      },
+      {
+        "weight": 0,
+        "reps": 12
+      },
+      {
+        "weight": 0,
+        "reps": 12
+      }
+    ],
+    "updatedAt": "2026-11-30",
+    "note": "Medium band. 12 steps per side each set."
+  },
+  "16:t4": {
+    "sets": [
+      {
+        "weight": "88.2",
+        "reps": 15
+      },
+      {
+        "weight": "88.2",
+        "reps": 15
+      },
+      {
+        "weight": "88.2",
+        "reps": 15
+      }
+    ],
+    "updatedAt": "2026-11-30",
+    "note": "16 kg + 24 kg kettlebells (35.2 + 53 lb), one in each hand."
+  },
+  "16:w1": {
+    "sets": [
+      {
+        "weight": "53",
+        "reps": 15
+      },
+      {
+        "weight": "53",
+        "reps": 15
+      },
+      {
+        "weight": "53",
+        "reps": 15
+      },
+      {
+        "weight": "53",
+        "reps": 15
+      },
+      {
+        "weight": "53",
+        "reps": 15
+      },
+      {
+        "weight": "53",
+        "reps": 15
+      }
+    ],
+    "updatedAt": "2026-11-30",
+    "note": "6 sets of 15 in 8 min (EMOM style), 53 lb KB."
+  },
+  "16:t1": {
+    "done": true,
+    "note": "15 min Intervals ride with Jess King. Warm-up was the 5 min Warm Up Ride (Matt Wilpers)."
   }
 }
