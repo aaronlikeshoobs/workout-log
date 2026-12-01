@@ -3211,7 +3211,7 @@
   },
   "16:t1": {
     "done": true,
-    "note": "15 min Intervals ride with Jess King. Warm-up was the 5 min Warm Up Ride (Matt Wilpers). | Tue Dec 1: 5 min warm-up ride (Olivia), 40 lb band pull-aparts, 10 min cool-down ride (Robin)."
+    "note": "15 min Intervals ride with Jess King. Warm-up was the 5 min Warm Up Ride (Matt Wilpers)."
   },
   "16:f3": {
     "sets": [
@@ -3359,5 +3359,10 @@
     ],
     "updatedAt": "2026-12-01",
     "note": "3 x 60 sec. Weight field is a placeholder, same as earlier plank logs."
+  },
+  "16:u6": {
+    "done": true,
+    "note": "5 min warm-up ride (Olivia), 40 lb band pull-aparts, 10 min cool-down ride (Robin).",
+    "updatedAt": "2026-12-01"
   }
 }
