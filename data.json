@@ -3211,6 +3211,153 @@
   },
   "16:t1": {
     "done": true,
-    "note": "15 min Intervals ride with Jess King. Warm-up was the 5 min Warm Up Ride (Matt Wilpers)."
+    "note": "15 min Intervals ride with Jess King. Warm-up was the 5 min Warm Up Ride (Matt Wilpers). | Tue Dec 1: 5 min warm-up ride (Olivia), 40 lb band pull-aparts, 10 min cool-down ride (Robin)."
+  },
+  "16:f3": {
+    "sets": [
+      {
+        "weight": 0,
+        "reps": 8
+      },
+      {
+        "weight": 0,
+        "reps": 8
+      },
+      {
+        "weight": 0,
+        "reps": 5
+      },
+      {
+        "weight": 0,
+        "reps": 4
+      }
+    ],
+    "updatedAt": "2026-12-01",
+    "note": "Blue band. 8 / 8 / 5 / 4."
+  },
+  "16:u1": {
+    "sets": [
+      {
+        "weight": "110",
+        "reps": 8
+      },
+      {
+        "weight": "110",
+        "reps": 8
+      },
+      {
+        "weight": "100",
+        "reps": 6
+      },
+      {
+        "weight": "90",
+        "reps": 8
+      }
+    ],
+    "updatedAt": "2026-12-01",
+    "note": "Combined weight. Per hand: 55 x 8, 55 x 8, 50 x 6, 45 x 8. Warm-up set 40 per hand x 10 (80 combined) not counted."
+  },
+  "16:u2": {
+    "sets": [
+      {
+        "weight": "40",
+        "reps": 10
+      },
+      {
+        "weight": "40",
+        "reps": 10
+      },
+      {
+        "weight": "40",
+        "reps": 10
+      },
+      {
+        "weight": "40",
+        "reps": 10
+      }
+    ],
+    "updatedAt": "2026-12-01",
+    "note": "40 lb in one hand, 10 reps per side, 4 sets."
+  },
+  "16:f2": {
+    "sets": [
+      {
+        "weight": "80",
+        "reps": 10
+      },
+      {
+        "weight": "80",
+        "reps": 10
+      },
+      {
+        "weight": "80",
+        "reps": 10
+      },
+      {
+        "weight": "80",
+        "reps": 10
+      }
+    ],
+    "updatedAt": "2026-12-01",
+    "note": "Combined weight. 40 lb per hand x 10, 4 sets."
+  },
+  "16:u3": {
+    "sets": [
+      {
+        "weight": 0,
+        "reps": 10
+      },
+      {
+        "weight": 0,
+        "reps": 8
+      },
+      {
+        "weight": 0,
+        "reps": 5
+      }
+    ],
+    "updatedAt": "2026-12-01",
+    "note": "Push-up bars. 10 / 8 / 5."
+  },
+  "16:u4": {
+    "sets": [
+      {
+        "weight": 0,
+        "reps": 15
+      },
+      {
+        "weight": 0,
+        "reps": 15
+      },
+      {
+        "weight": 0,
+        "reps": 15
+      }
+    ],
+    "updatedAt": "2026-12-01",
+    "note": "30 lb band. 15 reps x 3 sets."
+  },
+  "16:u5": {
+    "done": true,
+    "note": "3 x 8",
+    "updatedAt": "2026-12-01"
+  },
+  "16:m4": {
+    "sets": [
+      {
+        "weight": "1",
+        "reps": 60
+      },
+      {
+        "weight": "1",
+        "reps": 60
+      },
+      {
+        "weight": "1",
+        "reps": 60
+      }
+    ],
+    "updatedAt": "2026-12-01",
+    "note": "3 x 60 sec. Weight field is a placeholder, same as earlier plank logs."
   }
 }
