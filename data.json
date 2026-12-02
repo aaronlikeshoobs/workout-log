@@ -3364,5 +3364,38 @@
     "done": true,
     "note": "5 min warm-up ride (Olivia), 40 lb band pull-aparts, 10 min cool-down ride (Robin).",
     "updatedAt": "2026-12-01"
+  },
+  "16:u7": {
+    "done": true,
+    "note": "45 min FTP endurance ride with Matt Wilpers.",
+    "updatedAt": "2026-12-02"
+  },
+  "16:u8": {
+    "done": true,
+    "note": "3 x 10/side, checked off.",
+    "updatedAt": "2026-12-02"
+  },
+  "16:u9": {
+    "sets": [
+      {
+        "weight": "1",
+        "reps": 30
+      },
+      {
+        "weight": "1",
+        "reps": 30
+      },
+      {
+        "weight": "1",
+        "reps": 30
+      }
+    ],
+    "note": "30s per side, checked off.",
+    "updatedAt": "2026-12-02"
+  },
+  "16:u10": {
+    "done": true,
+    "note": "3 x 10, checked off.",
+    "updatedAt": "2026-12-02"
   }
 }
