@@ -2982,23 +2982,23 @@
         "exercises": [
           {
             "id": "v1",
-            "name": "Goblet Squat (70.4 lb KB, 3 sec down)",
+            "name": "Goblet Squat (3 sec down)",
             "target": "4 x 6",
-            "goal": "70.4",
+            "goal": "54",
             "category": "main"
           },
           {
             "id": "v2",
             "name": "KB Romanian Deadlift (3 sec down)",
             "target": "4 x 8",
-            "goal": "70.4",
+            "goal": "54",
             "category": "main"
           },
           {
             "id": "v3",
             "name": "KB Swings (EMOM)",
             "target": "8 x 10",
-            "goal": "70.4",
+            "goal": "54",
             "category": "accessory"
           },
           {
