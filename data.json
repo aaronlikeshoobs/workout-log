@@ -3397,5 +3397,138 @@
     "done": true,
     "note": "3 x 10, checked off.",
     "updatedAt": "2026-12-02"
+  },
+  "16:v1": {
+    "sets": [
+      {
+        "weight": "54",
+        "reps": 6
+      },
+      {
+        "weight": "54",
+        "reps": 6
+      },
+      {
+        "weight": "54",
+        "reps": 6
+      },
+      {
+        "weight": "54",
+        "reps": 6
+      }
+    ],
+    "note": "",
+    "updatedAt": "2026-12-03"
+  },
+  "16:v2": {
+    "sets": [
+      {
+        "weight": "80",
+        "reps": 8
+      },
+      {
+        "weight": "80",
+        "reps": 8
+      },
+      {
+        "weight": "80",
+        "reps": 8
+      },
+      {
+        "weight": "80",
+        "reps": 8
+      }
+    ],
+    "note": "",
+    "updatedAt": "2026-12-03"
+  },
+  "16:v3": {
+    "sets": [
+      {
+        "weight": "54",
+        "reps": 10
+      },
+      {
+        "weight": "54",
+        "reps": 10
+      },
+      {
+        "weight": "54",
+        "reps": 10
+      },
+      {
+        "weight": "54",
+        "reps": 10
+      },
+      {
+        "weight": "54",
+        "reps": 10
+      },
+      {
+        "weight": "54",
+        "reps": 10
+      },
+      {
+        "weight": "54",
+        "reps": 10
+      },
+      {
+        "weight": "54",
+        "reps": 10
+      }
+    ],
+    "note": "8 rounds complete.",
+    "updatedAt": "2026-12-03"
+  },
+  "16:v4": {
+    "sets": [
+      {
+        "weight": "0",
+        "reps": 15
+      },
+      {
+        "weight": "0",
+        "reps": 15
+      },
+      {
+        "weight": "0",
+        "reps": 15
+      }
+    ],
+    "note": "30 lb band",
+    "updatedAt": "2026-12-03"
+  },
+  "16:v5": {
+    "sets": [
+      {
+        "weight": "88.2",
+        "reps": 15
+      },
+      {
+        "weight": "88.2",
+        "reps": 15
+      },
+      {
+        "weight": "88.2",
+        "reps": 15
+      }
+    ],
+    "note": "24 kg + 16 kg kettlebells (combined)",
+    "updatedAt": "2026-12-03"
+  },
+  "16:v6": {
+    "done": true,
+    "note": "3 x 12. Core was a real grind.",
+    "updatedAt": "2026-12-03"
+  },
+  "16:v7": {
+    "done": true,
+    "note": "3 x 10",
+    "updatedAt": "2026-12-03"
+  },
+  "16:v8": {
+    "done": true,
+    "note": "Tabata ride with Hannah Frankson. 5 min warm-up ride with Matt Wilpers first.",
+    "updatedAt": "2026-12-03"
   }
 }
