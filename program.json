@@ -2974,6 +2974,69 @@
             "category": "accessory"
           }
         ]
+      },
+      {
+        "title": "Thursday",
+        "focus": "Heavy Lower Body + Core",
+        "note": "Heavy lower day, no barbell. Warm-up 6 min. Strength rest 90 sec; swings EMOM. Core rest 45 sec. Finish with a 15 min Peloton intervals ride and a 5 min cooldown. Stop any exercise for sharp knee pain.",
+        "exercises": [
+          {
+            "id": "v1",
+            "name": "Goblet Squat (70.4 lb KB, 3 sec down)",
+            "target": "4 x 6",
+            "goal": "70.4",
+            "category": "main"
+          },
+          {
+            "id": "v2",
+            "name": "KB Romanian Deadlift (3 sec down)",
+            "target": "4 x 8",
+            "goal": "70.4",
+            "category": "main"
+          },
+          {
+            "id": "v3",
+            "name": "KB Swings (EMOM)",
+            "target": "8 x 10",
+            "goal": "70.4",
+            "category": "accessory"
+          },
+          {
+            "id": "v4",
+            "name": "Single-Leg Glute Bridge (mid band)",
+            "target": "3 x 15/side",
+            "goal": "",
+            "category": "rehab"
+          },
+          {
+            "id": "v5",
+            "name": "Calf Raises (two kettlebells)",
+            "target": "3 x 15",
+            "goal": "105.6 combined (32 kg + 16 kg)",
+            "category": "accessory"
+          },
+          {
+            "id": "v6",
+            "name": "Hanging Knee Raises",
+            "target": "3 x 12",
+            "goal": "bodyweight",
+            "category": "accessory"
+          },
+          {
+            "id": "v7",
+            "name": "Ab Wheel",
+            "target": "3 x 10",
+            "goal": "bodyweight",
+            "category": "accessory"
+          },
+          {
+            "id": "v8",
+            "name": "Peloton Ride (intervals)",
+            "target": "15 min",
+            "goal": "n/a",
+            "category": "cardio"
+          }
+        ]
       }
     ]
   }
