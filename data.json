@@ -3530,5 +3530,37 @@
     "done": true,
     "note": "Tabata ride with Hannah Frankson. 5 min warm-up ride with Matt Wilpers first.",
     "updatedAt": "2026-12-03"
+  },
+  "16:y1": {
+    "sets": [
+      {
+        "weight": 0,
+        "reps": 8
+      },
+      {
+        "weight": 0,
+        "reps": 7
+      },
+      {
+        "weight": 0,
+        "reps": 5
+      },
+      {
+        "weight": 0,
+        "reps": 5
+      }
+    ],
+    "updatedAt": "2026-12-04",
+    "note": "Blue band. 8 / 7 / 5 / 5."
+  },
+  "16:y5": {
+    "sets": [
+      {
+        "weight": 0,
+        "reps": 25
+      }
+    ],
+    "updatedAt": "2026-12-04",
+    "note": "Push-up bars AMRAP, 25 reps."
   }
 }
