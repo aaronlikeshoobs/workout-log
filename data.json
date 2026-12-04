@@ -3562,5 +3562,19 @@
     ],
     "updatedAt": "2026-12-04",
     "note": "Push-up bars AMRAP, 25 reps."
+  },
+  "16:y4": {
+    "sets": [
+      {
+        "weight": "35.2",
+        "reps": 10
+      },
+      {
+        "weight": "35.2",
+        "reps": 10
+      }
+    ],
+    "updatedAt": "2026-12-04",
+    "note": "Swapped for single-arm kettlebell press, 16 kg (35.2 lb), 2 sets x 10 reps each arm."
   }
 }
