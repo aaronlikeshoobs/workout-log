@@ -3037,6 +3037,48 @@
             "category": "cardio"
           }
         ]
+      },
+      {
+        "title": "Friday",
+        "focus": "30-Min Upper Body Supersets",
+        "note": "Short on time: 30 min max. Warm-up 4 min. Superset A 4 rounds (rest 60 sec), Superset B 3 rounds (rest 45 sec), 2 min push-up AMRAP. Floor press instead of bench. Cut a round of Superset B if time runs short.",
+        "exercises": [
+          {
+            "id": "y1",
+            "name": "Pull-Ups (banded assist)",
+            "target": "4 x 8",
+            "goal": "blue band, aim 8 / 7 / 6 / 6",
+            "category": "main"
+          },
+          {
+            "id": "y2",
+            "name": "Dumbbell Floor Press",
+            "target": "4 x 8",
+            "goal": "110 combined (55 each), last 2 reps hard",
+            "category": "main"
+          },
+          {
+            "id": "y3",
+            "name": "One-Arm Dumbbell Row",
+            "target": "3 x 10/side",
+            "goal": "40, strict",
+            "category": "main"
+          },
+          {
+            "id": "y4",
+            "name": "Dumbbell Shoulder Press",
+            "target": "3 x 10",
+            "goal": "80 combined (40 each), no leg drive",
+            "category": "main"
+          },
+          {
+            "id": "y5",
+            "name": "Push-Ups (push-up bars) AMRAP",
+            "target": "1 x max",
+            "goal": "bodyweight",
+            "category": "accessory"
+          }
+        ]
       }
     ]
   }
