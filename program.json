@@ -3079,6 +3079,69 @@
             "category": "accessory"
           }
         ]
+      },
+      {
+        "title": "Saturday",
+        "focus": "Upper Body Strength + Core",
+        "note": "Full upper body with barbell and bench. Warm-up 6 min. Rest 2 min on bench and row, 90 sec on the rest. Core 45 sec rest. Finish with a 15 min easy spin and a 4 min cooldown. Set the rack safeties when benching alone.",
+        "exercises": [
+          {
+            "id": "z1",
+            "name": "Barbell Bench Press",
+            "target": "4 x 8",
+            "goal": "S1: 95 \u00b7 S2: 115 \u00b7 S3 (top): 135 \u00b7 S4: 135 \u2014 last 2 reps hard, clean",
+            "category": "main"
+          },
+          {
+            "id": "z2",
+            "name": "Pull-Ups (banded assist)",
+            "target": "4 x 8",
+            "goal": "blue band, aim 8 / 7 / 6 / 6",
+            "category": "main"
+          },
+          {
+            "id": "z3",
+            "name": "Barbell Row",
+            "target": "4 x 8",
+            "goal": "S1: 75 \u00b7 S2: 95 \u00b7 S3 (top): 115 \u00b7 S4: 105 \u2014 flat back, no heave",
+            "category": "main"
+          },
+          {
+            "id": "z4",
+            "name": "Dumbbell Shoulder Press",
+            "target": "3 x 10",
+            "goal": "80 combined (40 each), no leg drive",
+            "category": "main"
+          },
+          {
+            "id": "z5",
+            "name": "Band Face Pulls",
+            "target": "3 x 15",
+            "goal": "30 lb band",
+            "category": "accessory"
+          },
+          {
+            "id": "z6",
+            "name": "Ab Wheel",
+            "target": "3 x 10",
+            "goal": "bodyweight",
+            "category": "accessory"
+          },
+          {
+            "id": "z7",
+            "name": "Plank",
+            "target": "3x60s",
+            "goal": "3x60s \u00b7 bodyweight",
+            "category": "accessory"
+          },
+          {
+            "id": "z8",
+            "name": "Peloton Ride (easy flush)",
+            "target": "15 min",
+            "goal": "n/a",
+            "category": "cardio"
+          }
+        ]
       }
     ]
   }
