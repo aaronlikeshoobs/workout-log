@@ -3144,5 +3144,74 @@
         ]
       }
     ]
+  },
+  "17": {
+    "label": "Week 17 \u2014 Build",
+    "startDate": "2026-12-07",
+    "days": [
+      {
+        "title": "Monday",
+        "focus": "Lower Body + Conditioning",
+        "note": "Barbell lower day. Warm-up 6 min. Rest 2 min on squat, 90 sec on the rest. Swings EMOM, then a 15 min intervals ride and a 5 min cooldown. Set the rack safeties. Stop any exercise for sharp knee pain.",
+        "exercises": [
+          {
+            "id": "m1",
+            "name": "Barbell Back Squat",
+            "target": "4 x 6",
+            "goal": "S1: 95 \u00b7 S2: 125 \u00b7 S3 (top): 145 \u00b7 S4: 135 \u2014 full depth",
+            "category": "main"
+          },
+          {
+            "id": "f5",
+            "name": "KB Romanian Deadlift",
+            "target": "4 x 8",
+            "goal": "80",
+            "category": "main"
+          },
+          {
+            "id": "w6",
+            "name": "KB Reverse Lunge (one bell each hand)",
+            "target": "3 x 10/side",
+            "goal": "70.4 combined (16 kg + 16 kg)",
+            "category": "main"
+          },
+          {
+            "id": "t2",
+            "name": "Single-Leg Glute Bridge (mid band)",
+            "target": "3 x 15/side",
+            "goal": "",
+            "category": "rehab"
+          },
+          {
+            "id": "t3",
+            "name": "Standing Lateral Band Walk (medium band)",
+            "target": "3 x 12 steps/side",
+            "goal": "",
+            "category": "rehab"
+          },
+          {
+            "id": "t4",
+            "name": "Calf Raises (two kettlebells)",
+            "target": "3 x 15",
+            "goal": "105.6 combined (32 kg + 16 kg)",
+            "category": "accessory"
+          },
+          {
+            "id": "w1",
+            "name": "KB Swings (EMOM)",
+            "target": "8 x 12",
+            "goal": "54",
+            "category": "accessory"
+          },
+          {
+            "id": "t1",
+            "name": "Peloton Ride (intervals)",
+            "target": "15 min",
+            "goal": "n/a",
+            "category": "cardio"
+          }
+        ]
+      }
+    ]
   }
 }
