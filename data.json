@@ -3780,8 +3780,21 @@
     "updatedAt": 1796667433042
   },
   "17:t4": {
-    "done": true,
-    "note": "105 lb EZ bar + shrug",
+    "sets": [
+      {
+        "weight": 105,
+        "reps": 15
+      },
+      {
+        "weight": 105,
+        "reps": 15
+      },
+      {
+        "weight": 105,
+        "reps": 15
+      }
+    ],
+    "note": "EZ bar + shrug",
     "updatedAt": 1796667433042
   },
   "17:w1": {
