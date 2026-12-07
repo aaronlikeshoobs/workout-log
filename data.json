@@ -3706,5 +3706,125 @@
     "done": true,
     "note": "5 min warm-up ride with Jess King. 20 min dog walk instead of the easy spin.",
     "updatedAt": "2026-12-05"
+  },
+  "17:m1": {
+    "sets": [
+      {
+        "weight": 95,
+        "reps": 6
+      },
+      {
+        "weight": 125,
+        "reps": 6
+      },
+      {
+        "weight": 145,
+        "reps": 6
+      },
+      {
+        "weight": 135,
+        "reps": 6
+      }
+    ],
+    "note": "",
+    "updatedAt": 1796667433042
+  },
+  "17:f5": {
+    "sets": [
+      {
+        "weight": 80,
+        "reps": 8
+      },
+      {
+        "weight": 80,
+        "reps": 8
+      },
+      {
+        "weight": 80,
+        "reps": 8
+      },
+      {
+        "weight": 80,
+        "reps": 8
+      }
+    ],
+    "note": "",
+    "updatedAt": 1796667433042
+  },
+  "17:w6": {
+    "sets": [
+      {
+        "weight": 70,
+        "reps": 10
+      },
+      {
+        "weight": 70,
+        "reps": 10
+      },
+      {
+        "weight": 70,
+        "reps": 10
+      }
+    ],
+    "note": "Two 35 lb dumbbells (70 lb combined) instead of kettlebells",
+    "updatedAt": 1796667433042
+  },
+  "17:t2": {
+    "done": true,
+    "note": "",
+    "updatedAt": 1796667433042
+  },
+  "17:t3": {
+    "done": true,
+    "note": "",
+    "updatedAt": 1796667433042
+  },
+  "17:t4": {
+    "done": true,
+    "note": "105 lb EZ bar + shrug",
+    "updatedAt": 1796667433042
+  },
+  "17:w1": {
+    "sets": [
+      {
+        "weight": 54,
+        "reps": 12
+      },
+      {
+        "weight": 54,
+        "reps": 12
+      },
+      {
+        "weight": 54,
+        "reps": 12
+      },
+      {
+        "weight": 54,
+        "reps": 12
+      },
+      {
+        "weight": 54,
+        "reps": 12
+      },
+      {
+        "weight": 54,
+        "reps": 12
+      },
+      {
+        "weight": 54,
+        "reps": 12
+      },
+      {
+        "weight": 54,
+        "reps": 12
+      }
+    ],
+    "note": "",
+    "updatedAt": 1796667433042
+  },
+  "17:t1": {
+    "done": true,
+    "note": "15 min intervals ride with Jess King; 5 min Hannah Frankson warm-up",
+    "updatedAt": 1796667433042
   }
 }
