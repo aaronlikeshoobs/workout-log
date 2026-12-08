@@ -3281,6 +3281,41 @@
             "category": "cardio"
           }
         ]
+      },
+      {
+        "title": "Wednesday",
+        "focus": "Peloton Steady Ride + Core + Mobility",
+        "note": "Recovery day after Monday's squats and Tuesday's upper body. Ride steady and conversational (Zone 2), not hard. Core circuit: 3 rounds, rest 45 sec between exercises. Finish with 10 min mobility: kneeling hip flexor stretch, 90/90 hip switches, thoracic rotations, cat-cow, child's pose.",
+        "exercises": [
+          {
+            "id": "u7",
+            "name": "Peloton Ride (steady Zone 2)",
+            "target": "45 min",
+            "goal": "n/a",
+            "category": "cardio"
+          },
+          {
+            "id": "u8",
+            "name": "Dead Bug",
+            "target": "3 x 10/side",
+            "goal": "bodyweight",
+            "category": "accessory"
+          },
+          {
+            "id": "u9",
+            "name": "Side Plank",
+            "target": "3 x 40s/side",
+            "goal": "3x40s \u00b7 bodyweight",
+            "category": "accessory"
+          },
+          {
+            "id": "u10",
+            "name": "Hanging Knee Raises",
+            "target": "3 x 12",
+            "goal": "bodyweight",
+            "category": "accessory"
+          }
+        ]
       }
     ]
   }
