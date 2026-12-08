@@ -3839,5 +3839,152 @@
     "done": true,
     "note": "15 min intervals ride with Jess King; 5 min Hannah Frankson warm-up",
     "updatedAt": 1796667433042
+  },
+  "17:f3": {
+    "sets": [
+      {
+        "weight": 0,
+        "reps": 10
+      },
+      {
+        "weight": 0,
+        "reps": 8
+      },
+      {
+        "weight": 0,
+        "reps": 5
+      },
+      {
+        "weight": 0,
+        "reps": 5
+      }
+    ],
+    "note": "Purple band. 5 min warm-up ride with Tunde.",
+    "updatedAt": 1796751616239
+  },
+  "17:u1": {
+    "sets": [
+      {
+        "weight": 90,
+        "reps": 8
+      },
+      {
+        "weight": 110,
+        "reps": 8
+      },
+      {
+        "weight": 110,
+        "reps": 8
+      },
+      {
+        "weight": 100,
+        "reps": 8
+      }
+    ],
+    "note": "Combined weight, as prescribed.",
+    "updatedAt": 1796751616239
+  },
+  "17:u2": {
+    "sets": [
+      {
+        "weight": 35,
+        "reps": 10
+      },
+      {
+        "weight": 35,
+        "reps": 10
+      },
+      {
+        "weight": 35,
+        "reps": 10
+      },
+      {
+        "weight": 35,
+        "reps": 10
+      }
+    ],
+    "note": "35 lb, 10 reps per side, 4 sets.",
+    "updatedAt": 1796751616239
+  },
+  "17:f2": {
+    "sets": [
+      {
+        "weight": 80,
+        "reps": 5
+      },
+      {
+        "weight": 70,
+        "reps": 7
+      },
+      {
+        "weight": 60,
+        "reps": 10
+      },
+      {
+        "weight": 60,
+        "reps": 8
+      }
+    ],
+    "note": "Combined weight. Per hand: 40 x 5, 35 x 7, 30 x 10, 30 x 8.",
+    "updatedAt": 1796751616239
+  },
+  "17:u3": {
+    "sets": [
+      {
+        "weight": 0,
+        "reps": 12
+      },
+      {
+        "weight": 0,
+        "reps": 9
+      },
+      {
+        "weight": 0,
+        "reps": 6
+      }
+    ],
+    "note": "Push-up bars.",
+    "updatedAt": 1796751616239
+  },
+  "17:u4": {
+    "sets": [
+      {
+        "weight": 0,
+        "reps": 15
+      },
+      {
+        "weight": 0,
+        "reps": 15
+      },
+      {
+        "weight": 0,
+        "reps": 15
+      }
+    ],
+    "note": "30 lb band.",
+    "updatedAt": 1796751616239
+  },
+  "17:u5": {
+    "done": true,
+    "note": "3 x 10",
+    "updatedAt": 1796751616239
+  },
+  "17:m4": {
+    "sets": [
+      {
+        "weight": "1",
+        "reps": 75
+      },
+      {
+        "weight": "1",
+        "reps": 60
+      },
+      {
+        "weight": "1",
+        "reps": 60
+      }
+    ],
+    "note": "75 / 60 / 60 sec. Weight field is a placeholder.",
+    "updatedAt": 1796751616239
   }
 }
