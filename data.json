@@ -3986,5 +3986,10 @@
     ],
     "note": "75 / 60 / 60 sec. Weight field is a placeholder.",
     "updatedAt": 1796751616239
+  },
+  "17:u7": {
+    "done": true,
+    "note": "Hike instead of the ride: 93 min, 4.3 mi, 925 ft elevation, no weight.",
+    "updatedAt": 1796841738077
   }
 }
