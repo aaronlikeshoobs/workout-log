@@ -3991,5 +3991,138 @@
     "done": true,
     "note": "Hike instead of the ride: 93 min, 4.3 mi, 925 ft elevation, no weight.",
     "updatedAt": 1796841738077
+  },
+  "17:v1": {
+    "sets": [
+      {
+        "weight": 54,
+        "reps": 6
+      },
+      {
+        "weight": 54,
+        "reps": 6
+      },
+      {
+        "weight": 80,
+        "reps": 6
+      },
+      {
+        "weight": 80,
+        "reps": 6
+      }
+    ],
+    "note": "",
+    "updatedAt": 1796923894165
+  },
+  "17:v2": {
+    "sets": [
+      {
+        "weight": 95,
+        "reps": 8
+      },
+      {
+        "weight": 115,
+        "reps": 8
+      },
+      {
+        "weight": 135,
+        "reps": 8
+      },
+      {
+        "weight": 125,
+        "reps": 8
+      }
+    ],
+    "note": "Barbell RDL, as prescribed",
+    "updatedAt": 1796923894165
+  },
+  "17:v3": {
+    "sets": [
+      {
+        "weight": 54,
+        "reps": 12
+      },
+      {
+        "weight": 54,
+        "reps": 12
+      },
+      {
+        "weight": 54,
+        "reps": 12
+      },
+      {
+        "weight": 54,
+        "reps": 12
+      },
+      {
+        "weight": 54,
+        "reps": 12
+      },
+      {
+        "weight": 54,
+        "reps": 12
+      },
+      {
+        "weight": 54,
+        "reps": 12
+      },
+      {
+        "weight": 54,
+        "reps": 12
+      }
+    ],
+    "note": "",
+    "updatedAt": 1796923894165
+  },
+  "17:v4": {
+    "done": true,
+    "note": "3 x 15/side",
+    "updatedAt": 1796923894165
+  },
+  "17:v5": {
+    "sets": [
+      {
+        "weight": 88.2,
+        "reps": 15
+      },
+      {
+        "weight": 88.2,
+        "reps": 15
+      },
+      {
+        "weight": 88.2,
+        "reps": 15
+      }
+    ],
+    "note": "16 kg + 24 kg combined, with a shrug",
+    "updatedAt": 1796923894165
+  },
+  "17:v6": {
+    "sets": [
+      {
+        "weight": 0,
+        "reps": 15
+      },
+      {
+        "weight": 0,
+        "reps": 15
+      },
+      {
+        "weight": 0,
+        "reps": 9
+      }
+    ],
+    "note": "",
+    "updatedAt": 1796923894165
+  },
+  "17:v7": {
+    "done": true,
+    "note": "3 x 12",
+    "updatedAt": 1796923894165
+  },
+  "17:v8": {
+    "done": true,
+    "note": "15 min HIIT ride with Leanne; 5 min warm-up ride with Dennis",
+    "updatedAt": 1796923894165
   }
 }
