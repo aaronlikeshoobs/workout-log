@@ -3320,7 +3320,7 @@
       {
         "title": "Thursday",
         "focus": "Heavy Lower Body + Core",
-        "note": "Heavy lower day, no barbell. Warm-up 6 min. Strength rest 90 sec; swings EMOM. Core rest 45 sec. Finish with a 15 min Peloton intervals ride and a 5 min cooldown. Goblet squat steps up to 70.4 lb on the last two sets. Stop any exercise for sharp knee pain.",
+        "note": "Heavy lower day. Warm-up 6 min. Strength rest 90 sec; swings EMOM. Core rest 45 sec. Finish with a 15 min Peloton intervals ride and a 5 min cooldown. Goblet squat steps up to 70.4 lb on the last two sets. Stop any exercise for sharp knee pain.",
         "exercises": [
           {
             "id": "v1",
@@ -3331,9 +3331,9 @@
           },
           {
             "id": "v2",
-            "name": "KB Romanian Deadlift (3 sec down)",
+            "name": "Barbell Romanian Deadlift (3 sec down)",
             "target": "4 x 8",
-            "goal": "80",
+            "goal": "S1: 95 \u00b7 S2: 115 \u00b7 S3 (top): 135 \u00b7 S4: 125 \u2014 flat back, last set 2 reps in the tank",
             "category": "main"
           },
           {
