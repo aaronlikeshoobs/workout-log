@@ -4124,5 +4124,182 @@
     "done": true,
     "note": "15 min HIIT ride with Leanne; 5 min warm-up ride with Dennis",
     "updatedAt": 1796923894165
+  },
+  "17:y1": {
+    "sets": [
+      {
+        "weight": 0,
+        "reps": 10
+      },
+      {
+        "weight": 0,
+        "reps": 9
+      },
+      {
+        "weight": 0,
+        "reps": 7
+      },
+      {
+        "weight": 0,
+        "reps": 5
+      }
+    ],
+    "note": "Purple band. 5 min warm-up ride with Jess King.",
+    "updatedAt": 1797015487654
+  },
+  "17:y2": {
+    "sets": [
+      {
+        "weight": 100,
+        "reps": 8
+      },
+      {
+        "weight": 100,
+        "reps": 8
+      },
+      {
+        "weight": 100,
+        "reps": 8
+      },
+      {
+        "weight": 100,
+        "reps": 8
+      }
+    ],
+    "note": "",
+    "updatedAt": 1797015487654
+  },
+  "17:y3": {
+    "sets": [
+      {
+        "weight": 35,
+        "reps": 10
+      },
+      {
+        "weight": 35,
+        "reps": 10
+      },
+      {
+        "weight": 35,
+        "reps": 10
+      }
+    ],
+    "note": "35 lb per side",
+    "updatedAt": 1797015487654
+  },
+  "17:y4": {
+    "sets": [
+      {
+        "weight": 70,
+        "reps": 10
+      },
+      {
+        "weight": 60,
+        "reps": 10
+      },
+      {
+        "weight": 60,
+        "reps": 10
+      }
+    ],
+    "note": "Combined weight",
+    "updatedAt": 1797015487654
+  },
+  "17:g1": {
+    "sets": [
+      {
+        "weight": 20,
+        "reps": 12
+      },
+      {
+        "weight": 20,
+        "reps": 12
+      },
+      {
+        "weight": 20,
+        "reps": 12
+      }
+    ],
+    "note": "",
+    "updatedAt": 1797015487654
+  },
+  "17:g2": {
+    "sets": [
+      {
+        "weight": 50,
+        "reps": 10
+      },
+      {
+        "weight": 50,
+        "reps": 10
+      },
+      {
+        "weight": 50,
+        "reps": 10
+      }
+    ],
+    "note": "",
+    "updatedAt": 1797015487654
+  },
+  "17:g3": {
+    "sets": [
+      {
+        "weight": 50,
+        "reps": 10
+      },
+      {
+        "weight": 50,
+        "reps": 10
+      },
+      {
+        "weight": 50,
+        "reps": 10
+      }
+    ],
+    "note": "",
+    "updatedAt": 1797015487654
+  },
+  "17:y5": {
+    "sets": [
+      {
+        "weight": 0,
+        "reps": 18
+      }
+    ],
+    "note": "Triceps burnt out",
+    "updatedAt": 1797015487654
+  },
+  "17:g4": {
+    "sets": [
+      {
+        "weight": 0,
+        "reps": 15
+      },
+      {
+        "weight": 0,
+        "reps": 15
+      },
+      {
+        "weight": 0,
+        "reps": 15
+      }
+    ],
+    "note": "30 lb band",
+    "updatedAt": 1797015487654
+  },
+  "17:g5": {
+    "done": true,
+    "note": "2 x 10/side",
+    "updatedAt": 1797015487654
+  },
+  "17:g6": {
+    "done": true,
+    "note": "2 x 40 sec/side",
+    "updatedAt": 1797015487654
+  },
+  "17:g7": {
+    "done": true,
+    "note": "10 min cool down ride with Tunde",
+    "updatedAt": 1797015487654
   }
 }
