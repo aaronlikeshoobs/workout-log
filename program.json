@@ -3379,6 +3379,97 @@
             "category": "cardio"
           }
         ]
+      },
+      {
+        "title": "Friday",
+        "focus": "Upper Body + Arms + Core Makeup",
+        "note": "Legs fresh enough after Thursday, so upper body. Warm-up: 3 min easy spin, 15 band pull-aparts, 10 scapular push-ups, 10 arm circles each way. Supersets: pull-ups with floor press, row with shoulder press, curl with skull crusher. Rest 90 sec between supersets. Finish with a 10 min easy Peloton flush and stretches.",
+        "exercises": [
+          {
+            "id": "y1",
+            "name": "Pull-Ups (banded assist)",
+            "target": "4 x 8",
+            "goal": "blue band, aim 8 / 8 / 7 / 6",
+            "category": "main"
+          },
+          {
+            "id": "y2",
+            "name": "Dumbbell Floor Press",
+            "target": "4 x 8",
+            "goal": "100 combined (50 each), last 2 reps hard",
+            "category": "main"
+          },
+          {
+            "id": "y3",
+            "name": "One-Arm Dumbbell Row",
+            "target": "3 x 10/side",
+            "goal": "40, strict",
+            "category": "main"
+          },
+          {
+            "id": "y4",
+            "name": "Dumbbell Shoulder Press",
+            "target": "3 x 10",
+            "goal": "70 combined (35 each), no leg drive",
+            "category": "main"
+          },
+          {
+            "id": "g1",
+            "name": "Dumbbell Lateral Raises",
+            "target": "3 x 12",
+            "goal": "20 combined (10 each), slow",
+            "category": "accessory"
+          },
+          {
+            "id": "g2",
+            "name": "EZ Bar Curls",
+            "target": "3 x 10",
+            "goal": "strict, pick a weight and log it",
+            "category": "accessory"
+          },
+          {
+            "id": "g3",
+            "name": "EZ Bar Skull Crushers",
+            "target": "3 x 10",
+            "goal": "light, elbows tucked, log the weight",
+            "category": "accessory"
+          },
+          {
+            "id": "y5",
+            "name": "Push-Ups (push-up bars) AMRAP",
+            "target": "1 x max",
+            "goal": "bodyweight, beat 25",
+            "category": "accessory"
+          },
+          {
+            "id": "g4",
+            "name": "Band Face Pulls",
+            "target": "3 x 15",
+            "goal": "30 lb band",
+            "category": "accessory"
+          },
+          {
+            "id": "g5",
+            "name": "Dead Bug",
+            "target": "2 x 10/side",
+            "goal": "bodyweight, slow",
+            "category": "accessory"
+          },
+          {
+            "id": "g6",
+            "name": "Side Plank",
+            "target": "2 x 40s/side",
+            "goal": "bodyweight",
+            "category": "accessory"
+          },
+          {
+            "id": "g7",
+            "name": "Peloton Flush",
+            "target": "10 min",
+            "goal": "n/a",
+            "category": "cardio"
+          }
+        ]
       }
     ]
   }
