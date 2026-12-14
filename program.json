@@ -3472,5 +3472,53 @@
         ]
       }
     ]
+  },
+  "18": {
+    "label": "Week 18 \u2014 Build",
+    "startDate": "2026-12-14",
+    "days": [
+      {
+        "title": "Monday",
+        "focus": "Recovery Day",
+        "note": "Sore after two days of hauling and splitting wood. No lifting, nothing to failure. Easy effort all day: you should be able to talk the whole time. Protein 170 g, 3 L water, bed by 10pm.",
+        "exercises": [
+          {
+            "id": "r1",
+            "name": "Peloton Easy Spin",
+            "target": "30 min",
+            "goal": "n/a",
+            "category": "cardio"
+          },
+          {
+            "id": "r2",
+            "name": "Mobility Flow",
+            "target": "12 min",
+            "goal": "n/a",
+            "category": "rehab"
+          },
+          {
+            "id": "r3",
+            "name": "Foam Roll",
+            "target": "10 min",
+            "goal": "n/a",
+            "category": "rehab"
+          },
+          {
+            "id": "r4",
+            "name": "Band Pull-Aparts",
+            "target": "2 x 15",
+            "goal": "light band, easy",
+            "category": "rehab"
+          },
+          {
+            "id": "r5",
+            "name": "Easy Walk",
+            "target": "20 min",
+            "goal": "n/a",
+            "category": "cardio"
+          }
+        ]
+      }
+    ]
   }
 }
