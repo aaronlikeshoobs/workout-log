@@ -3518,6 +3518,97 @@
             "category": "cardio"
           }
         ]
+      },
+      {
+        "title": "Tuesday",
+        "focus": "Heavy wood day",
+        "note": "Log splitter, about 8 hours. Counts as the workout.",
+        "exercises": [
+          {
+            "id": "t1",
+            "name": "Wood Splitting (8 hrs)",
+            "target": "8 hrs",
+            "goal": "n/a",
+            "category": "Conditioning"
+          }
+        ]
+      },
+      {
+        "title": "Wednesday",
+        "focus": "Light Full Body",
+        "note": "Sore from wood day. RPE 5-6, stop 4 reps short of failure, smooth tempo.",
+        "exercises": [
+          {
+            "id": "l1",
+            "name": "Easy Walk",
+            "target": "25-30 min",
+            "goal": "n/a",
+            "category": "Warm-up"
+          },
+          {
+            "id": "l2",
+            "name": "Mobility Flow",
+            "target": "8 min",
+            "goal": "n/a",
+            "category": "Warm-up"
+          },
+          {
+            "id": "l3",
+            "name": "Goblet Squat 16 kg",
+            "target": "2x10",
+            "goal": "35",
+            "category": "Legs"
+          },
+          {
+            "id": "l4",
+            "name": "DB Floor Press",
+            "target": "2x10",
+            "goal": "70",
+            "category": "Push"
+          },
+          {
+            "id": "l5",
+            "name": "One-Arm DB Row",
+            "target": "2x10/side",
+            "goal": "30",
+            "category": "Pull"
+          },
+          {
+            "id": "l6",
+            "name": "Single-Leg RDL 12 kg",
+            "target": "2x8/side",
+            "goal": "26",
+            "category": "Legs"
+          },
+          {
+            "id": "l7",
+            "name": "Band Face Pulls",
+            "target": "2x15",
+            "goal": "30 lb band",
+            "category": "Shoulders"
+          },
+          {
+            "id": "l8",
+            "name": "Dead Bug",
+            "target": "2x8/side",
+            "goal": "bodyweight",
+            "category": "Core"
+          },
+          {
+            "id": "l9",
+            "name": "Plank",
+            "target": "2x30s",
+            "goal": "bodyweight",
+            "category": "Core"
+          },
+          {
+            "id": "l10",
+            "name": "Foam Roll",
+            "target": "8 min",
+            "goal": "n/a",
+            "category": "Recovery"
+          }
+        ]
       }
     ]
   }
